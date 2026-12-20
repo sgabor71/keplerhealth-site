@@ -1,59 +1,343 @@
 <!DOCTYPE html>
 <html lang="en-GB">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Privacy – Kepler Health</title>
-  <meta name="description" content="How Kepler Health protects your privacy.">
-  <link rel="stylesheet" href="styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy – Kepler Health</title>
+<meta name="description" content="How the Kepler Health app and website handle your information. Your health information stays on your phone.">
+<style>
+  :root {
+    --ink: #1F2A2E;
+    --sub: #4A5558;
+    --teal: #0F8C80;
+    --line: #D9E2E1;
+    --tint: #EEF7F6;
+    --bg: #FFFFFF;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    font-size: 18px;
+    line-height: 1.6;
+  }
+  a { color: var(--teal); }
+  a:focus, a:hover { text-decoration-thickness: 2px; }
+  header, footer { border-color: var(--line); }
+  header { border-bottom: 1px solid var(--line); }
+  .bar {
+    max-width: 820px; margin: 0 auto; padding: 16px 20px;
+    display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px;
+  }
+  .brand { font-weight: 700; font-size: 22px; color: var(--ink); text-decoration: none; margin-right: auto; }
+  nav a { margin-right: 18px; text-decoration: none; font-weight: 600; }
+  nav a[aria-current="page"] { text-decoration: underline; }
+  main { max-width: 820px; margin: 0 auto; padding: 24px 20px 48px; }
+  h1 { font-size: 32px; line-height: 1.25; margin: 8px 0 4px; }
+  h2 { font-size: 24px; line-height: 1.3; margin: 40px 0 8px; padding-top: 8px; border-top: 1px solid var(--line); }
+  h3 { font-size: 20px; margin: 24px 0 6px; }
+  .updated { color: var(--sub); margin: 0 0 24px; }
+  .short {
+    background: var(--tint); border: 2px solid var(--teal); border-radius: 14px;
+    padding: 8px 22px 12px; margin: 20px 0;
+  }
+  .short h2 { border-top: none; margin-top: 12px; }
+  ul, ol { padding-left: 1.3em; }
+  li { margin: 6px 0; }
+  .toc { columns: 2; column-gap: 32px; padding-left: 1.3em; }
+  .toc li { margin: 2px 0; break-inside: avoid; }
+  footer { border-top: 1px solid var(--line); margin-top: 24px; }
+  footer .bar { display: block; color: var(--sub); font-size: 16px; }
+  footer nav { margin-bottom: 10px; }
+  footer p { margin: 4px 0; }
+  @media (max-width: 600px) {
+    body { font-size: 17px; }
+    h1 { font-size: 28px; }
+    .toc { columns: 1; }
+  }
+  @media print {
+    header nav, footer nav { display: none; }
+    a { color: var(--ink); }
+  }
+</style>
 </head>
 <body>
-  <header>
-    <div class="wrap">
-      <a class="brand" href="index.html">Kepler Health</a>
-      <nav>
-        <a href="index.html">Home</a>
-        <a href="about.html">About us</a>
-        <a class="active" href="privacy.html">Privacy</a>
-        <a href="contact.html">Contact</a>
-      </nav>
-    </div>
-  </header>
 
-  <main class="wrap">
-    <div class="page">
-      <h1>Privacy</h1>
-      <p>Your health information is personal. This page explains our approach. The full privacy policy for the app will be published here before the app is released.</p>
+<header>
+  <div class="bar">
+    <a class="brand" href="index.html">Kepler Health</a>
+    <nav aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="about.html">About us</a>
+      <a href="privacy.html" aria-current="page">Privacy</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
 
-      <h2>Our privacy promise</h2>
-      <ul>
-        <li>Your health records are stored on your own phone, encrypted. They are not stored on our servers.</li>
-        <li>You don't need to create an account.</li>
-        <li>We don't show adverts and we never sell your data.</li>
-        <li>You choose what to share. A health summary only leaves your phone when you share it yourself.</li>
-        <li>You can make your own backup, and delete all your data from the app at any time.</li>
-        <li>Optional smart insights (coming later) will only run if you switch them on. Your information will be sent without your name or contact details and deleted straight away.</li>
-      </ul>
+<main>
+<h1>Privacy policy</h1>
+<p class="updated"><strong>Last updated:</strong> 20 December 2026</p>
 
-      <h2>This website</h2>
-      <p>This website does not use cookies, analytics or tracking. If you email us, we use your email only to reply to you, and we delete it when it is no longer needed.</p>
+<p>This policy covers the Kepler Health app (for Android and iPhone) and this website.</p>
 
-      <h2>Who is responsible</h2>
-      <p>Kepler Health Ltd, 82A James Carter Road, Mildenhall, Suffolk, IP28 7DE, United Kingdom.</p>
+<div class="short">
+<h2 id="short">The short version</h2>
+<ul>
+  <li><strong>Your health information stays on your phone.</strong> The app has no account and no login. We do not run a server that holds your health data.</li>
+  <li><strong>We cannot see your information.</strong> It is stored in an encrypted database on your phone. We have no copy of it.</li>
+  <li><strong>We never sell your information</strong> and we never use it for advertising.</li>
+  <li><strong>You are in control.</strong> You can see, change, back up, share or delete everything yourself, in the app.</li>
+  <li><strong>Photos are read on your phone.</strong> Photos of results and medicine boxes are not kept. Copies of letters are kept only inside the app, encrypted, and only if you choose.</li>
+  <li><strong>Watch data is read only.</strong> If you connect a watch through Health Connect, the app reads your data and never writes to it or passes it on.</li>
+  <li><strong>This website</strong> does not use cookies, analytics or tracking.</li>
+</ul>
+</div>
 
-      <h2>Questions</h2>
-      <p>Email <a href="mailto:privacy@keplerhealth.app">privacy@keplerhealth.app</a>. If you are unhappy with how we handle your information, you can also contact the Information Commissioner's Office (ico.org.uk).</p>
-    </div>
-  </main>
+<p><strong>Contents</strong></p>
+<ol class="toc">
+  <li><a href="#who">Who we are</a></li>
+  <li><a href="#where">Where your information is kept</a></li>
+  <li><a href="#what">What information the app holds</a></li>
+  <li><a href="#watch">Health Connect and Apple Health</a></li>
+  <li><a href="#photos">Camera, photos and files</a></li>
+  <li><a href="#why">Why we use your information, and our legal basis</a></li>
+  <li><a href="#backups">Backups</a></li>
+  <li><a href="#sharing">Sharing your information</a></li>
+  <li><a href="#safe">Keeping your information safe</a></li>
+  <li><a href="#delete">How long information is kept, and deleting it</a></li>
+  <li><a href="#rights">Your rights</a></li>
+  <li><a href="#estimates">Estimates and automated decisions</a></li>
+  <li><a href="#transfers">Transfers outside the UK</a></li>
+  <li><a href="#age">Age</a></li>
+  <li><a href="#website">This website</a></li>
+  <li><a href="#future">Future features</a></li>
+  <li><a href="#complaints">Complaints</a></li>
+  <li><a href="#changes">Changes to this policy</a></li>
+  <li><a href="#contact">Contact us</a></li>
+</ol>
 
-  <footer>
-    <div class="wrap">
-      <p class="links"><a href="about.html">About us</a><a href="privacy.html">Privacy</a><a href="contact.html">Contact</a></p>
-      <p>Kepler Health is a wellbeing app, not a medical device, and does not give medical advice.</p>
-      <p>Kepler Health Ltd · Registered in England and Wales, company number 17609433</p>
-      <p>Registered office: 82A James Carter Road, Mildenhall, Suffolk, IP28 7DE, United Kingdom</p>
-      <p>© 2026 Kepler Health Ltd</p>
-    </div>
-  </footer>
+<h2 id="who">1. Who we are</h2>
+<p>Kepler Health is made by Kepler Health Ltd, a company registered in England and Wales (company number 17609433). Our registered office is 82A James Carter Road, Mildenhall, Suffolk, IP28 7DE, United Kingdom.</p>
+<p>We are registered with the Information Commissioner's Office (ICO) and pay the data protection fee. Our ICO registration number is <strong>ZC328525</strong>.</p>
+<p>If you have any question about this policy or your information, email us at <a href="mailto:privacy@keplerhealth.app"><strong>privacy@keplerhealth.app</strong></a>.</p>
+<p>In this policy, "we", "us" and "our" mean Kepler Health Ltd. "The app" means the Kepler Health app for Android and iPhone.</p>
+
+<h2 id="where">2. Where your information is kept</h2>
+<p>Everything you add to the app, and everything it reads from your watch, is stored <strong>only on your phone</strong>, in a database that is encrypted. The key that unlocks it is kept in your phone's secure key storage.</p>
+<ul>
+  <li>The app does not send your health information to us or to anyone else.</li>
+  <li>The app does not need an internet connection to work, except to read watch data through Health Connect (which happens on the phone) and for the phone's own services.</li>
+  <li>The app's data is <strong>excluded</strong> from your phone's automatic cloud backup and from phone-to-phone transfer, so it is not copied to Google's or anyone else's cloud without you knowing.</li>
+</ul>
+<p>On iPhone, the app's health information is likewise kept out of iCloud and iCloud Backup.</p>
+<p>Because the information never reaches us, we cannot recover it if your phone is lost, broken or reset. <strong>Please make regular backups</strong> (see section 7).</p>
+
+<h2 id="what">3. What information the app holds</h2>
+<p>The app only holds what you choose to add, or what you allow it to read from Health Connect or Apple Health. This may include:</p>
+
+<h3>About you (your profile)</h3>
+<ul>
+  <li>name, date of birth, sex, height and weight</li>
+  <li>units and region (UK or US)</li>
+  <li>your NHS number, only if you choose to add it (see "Your NHS number" below)</li>
+  <li>how you rate your own health and fitness for your age, only if you choose to answer</li>
+  <li>family background (ethnic group), only if you choose to tick it. This is optional and is used only to apply the right NHS (NICE) body mass index (BMI) ranges.</li>
+</ul>
+
+<h3>Your health record</h3>
+<ul>
+  <li>medical history, conditions, allergies, medicines and supplements, and when you took them</li>
+  <li>dose plans (when a medicine dose goes up or down over time)</li>
+  <li>blood and other test results, vital signs (such as blood pressure, pulse, temperature, oxygen level), vaccines</li>
+  <li>symptoms, a gut diary (bowel habits), a women's health diary (periods and menopause), mood and energy, journal notes, smoking and alcohol</li>
+  <li>appointments and reminders</li>
+  <li>letters and documents you scan or import: their text, and a copy of the original if you choose to keep it (see section 5)</li>
+  <li>reports you prepare for your doctor</li>
+</ul>
+
+<h3>Your fitness</h3>
+<ul>
+  <li>activities, regular routines, weekly goals</li>
+  <li>body measurements (such as waist, hip and body fat)</li>
+  <li>sleep</li>
+  <li>fitness test results and personal bests</li>
+</ul>
+
+<h3>From your watch or fitness band</h3>
+<p>Only if you connect it (see section 4).</p>
+
+<h3>App settings</h3>
+<p>Such as reminder times, Home screen layout and backup reminders.</p>
+
+<p>Some of this is <strong>health information</strong> and some may reveal your <strong>ethnic origin</strong>. UK law treats both as "special category" data, which needs extra protection. That is one reason we keep it on your phone only.</p>
+
+<h3>Your NHS number</h3>
+<p>Adding your NHS number is optional. It is stored encrypted on your phone with the rest of your information.</p>
+<ul>
+  <li>It is shown on your Health summary only when the <strong>NHS number</strong> switch is on. You can turn it off for each report.</li>
+  <li>The app does <strong>not</strong> send it to the NHS, to us or to anyone else, and the app does not connect to NHS systems.</li>
+</ul>
+
+<h3>Reminders</h3>
+<p>Medicine and appointment reminders are set on your phone. They are not sent through us. Reminders can appear on your lock screen and may show the medicine name and dose. You can change what shows on the lock screen in your phone's notification settings.</p>
+
+<h2 id="watch">4. Health Connect and Apple Health (watches and fitness bands)</h2>
+<h3>Health Connect (Android)</h3>
+<p>On Android, the app can read data from <strong>Health Connect</strong>, the phone's own health store, which your watch or fitness app (for example Zepp, Fitbit or Garmin Connect) writes to. You choose whether to connect, and which kinds of data to allow.</p>
+<p><strong>What the app can read, if you allow it:</strong> steps, exercise sessions, distance, heart rate, resting heart rate, heart rate variability, oxygen saturation, breathing rate, sleep, weight, body fat, lean body mass, blood pressure, body temperature, and older data from before you connected. Readings from smart scales, blood pressure monitors and thermometers are shown in your Vitals and Body pages, tagged so you can see where they came from. The app does not read calories. It only asks for data it shows on screen.</p>
+<p><strong>How it is used:</strong> to show your steps, active minutes, heart rate, oxygen level, sleep and body readings in the app, alongside the rest of your health record, and in your own charts and doctor reports.</p>
+<p><strong>What the app does NOT do:</strong></p>
+<ul>
+  <li>it does <strong>not</strong> write anything to Health Connect</li>
+  <li>it does <strong>not</strong> send your Health Connect data off your phone</li>
+  <li>it does <strong>not</strong> sell or transfer your Health Connect data to anyone</li>
+  <li>it does <strong>not</strong> use it for advertising, or for credit, insurance, lending or employment decisions</li>
+</ul>
+<p>The use of information received from Health Connect will adhere to the Health Connect Permissions policy, including the Limited Use requirements.</p>
+<p><strong>How to stop it:</strong> in the app go to <strong>Settings → Connected devices → Disconnect</strong>. You can choose to also delete the watch data already copied into the app. You can also remove the app's access at any time in your phone's Health Connect settings.</p>
+
+<h3>Apple Health (iPhone)</h3>
+<p>The iPhone app is coming later. When it is available, it can read data from the <strong>Apple Health</strong> app, which your iPhone, Apple Watch or other fitness apps write to. It will ask only for the same kinds of data as listed above for Android. Apple Health asks you which kinds of data to allow, and you can change this at any time in your iPhone's <strong>Settings → Privacy &amp; Security → Health</strong> (or in the Health app).</p>
+<p>The same promises apply as for Health Connect. Information the app gets from Apple Health:</p>
+<ul>
+  <li>stays on your iPhone and is <strong>not</strong> sent to us or anyone else</li>
+  <li>is <strong>never</strong> sold, and never given to advertising platforms, data brokers or information resellers</li>
+  <li>is <strong>never</strong> used for advertising, marketing or data mining</li>
+  <li>is <strong>never</strong> stored in iCloud by the app</li>
+  <li>is <strong>not</strong> shared with anyone without your permission</li>
+</ul>
+<p>The app does not write anything to Apple Health.</p>
+
+<h2 id="photos">5. Camera, photos and files</h2>
+<p>You can photograph or import blood test results, letters and medicine boxes, or import a PDF.</p>
+<ul>
+  <li><strong>The text is read on your phone</strong>, using Google's ML Kit text recognition. Your photos and the text in them are <strong>not sent</strong> to Google or to us.</li>
+  <li><strong>Photos of results and medicine boxes are not kept.</strong> The app reads the text, you check it, and the photo is deleted from the app.</li>
+  <li><strong>Letters:</strong> the text is kept in the app, so you can read and search it. You can also choose to <strong>keep a copy of the original</strong> photo or PDF. It is copied into the app's encrypted database, not linked to your gallery or files. You can delete the copy at any time.</li>
+  <li>The app <strong>never deletes or changes</strong> photos in your phone's own gallery.</li>
+  <li>On screen and in any PDF you share, the app hides your own name, address, date of birth and NHS number in letter text where it can find them.</li>
+  <li>ML Kit sends Google <strong>anonymous technical information</strong> about how it is working (such as phone model, app version and how long reading took). This does <strong>not</strong> include your photos, the text or your health information. Google uses it to keep ML Kit working well.</li>
+</ul>
+<p>The app only uses the camera when you tap to take a photo, and only opens the photos and files you pick. It does not look through your gallery.</p>
+
+<h2 id="why">6. Why we use your information, and our legal basis</h2>
+<p>The app uses your information only to give you the features you use: to store your health and fitness record, show trends and estimates, remind you about medicines and appointments, and prepare reports for you to share.</p>
+<p>Under UK data protection law (the UK GDPR and the Data Protection Act 2018):</p>
+<ul>
+  <li><strong>Using the app:</strong> we rely on your <strong>consent</strong>. You give it when you start using the app and add information.</li>
+  <li><strong>Health information and ethnic origin:</strong> we rely on your <strong>explicit consent</strong>, which the app asks for clearly the first time you use it. You can withdraw it at any time by deleting your data (see section 10). This does not affect anything done before you withdrew it.</li>
+  <li><strong>When you email us:</strong> we use your email and message to reply to you. Our legal basis is our <strong>legitimate interest</strong> in answering your questions and running our service.</li>
+</ul>
+<p>You do not have to give any information. Some features will not work without it (for example, BMI needs your height and weight).</p>
+
+<h2 id="backups">7. Backups</h2>
+<p>You can make a backup file in <strong>Settings → Backup &amp; restore</strong>. The backup file contains all your information from the app, including dose plans and your app settings. Copies of original letters are included unless you untick "Include originals".</p>
+<ul>
+  <li><strong>You choose where the file is saved</strong> (for example your phone, Google Drive or a computer). We never receive it.</li>
+  <li><strong>We strongly recommend adding a password.</strong> With a password, the file is encrypted with strong encryption (AES-GCM) and cannot be read without the password. <strong>Without a password, anyone who gets the file could read it.</strong></li>
+  <li>We cannot recover a forgotten backup password.</li>
+  <li>Wherever you store the file, that service's own privacy policy applies.</li>
+</ul>
+
+<h2 id="sharing">8. Sharing your information</h2>
+<p><strong>We do not share your information with anyone</strong>, because we do not have it.</p>
+<p><strong>You can choose to share.</strong> When you tap Share on a doctor report or a letter, the app makes a PDF and opens your phone's share menu. You decide where it goes (for example email, WhatsApp or Google Drive). Once it leaves the app, the privacy policy of the app or person you send it to applies.</p>
+<p><strong>Other companies involved:</strong></p>
+<ul>
+  <li><strong>Google Play and Apple's App Store</strong> handle downloads, updates and (in future) payments. Their own privacy policies apply.</li>
+  <li><strong>Google ML Kit</strong>, as explained in section 5.</li>
+</ul>
+
+<h2 id="safe">9. Keeping your information safe</h2>
+<ul>
+  <li>Your data is stored in an <strong>encrypted database</strong> on your phone.</li>
+  <li>The encryption key is kept in your phone's <strong>secure key storage</strong>.</li>
+  <li>There is <strong>no server and no account</strong>, so there is no password of yours that can be stolen from us and no central store of users' data to be hacked.</li>
+  <li>Personal details are hidden in shared letters (see section 5).</li>
+  <li><strong>Optional app lock</strong> (Settings → App lock): the app asks for your fingerprint, face or phone PIN when it opens and when you come back after a while. This is checked by your phone. The app never sees or stores your fingerprint, face or PIN. While the lock is on, the app's preview in your recent apps list is hidden.</li>
+</ul>
+<p>You can help by using a screen lock on your phone, keeping your phone updated, turning on app lock, and adding a password to backups.</p>
+
+<h2 id="delete">10. How long information is kept, and deleting it</h2>
+<p>Your information stays on your phone <strong>until you delete it</strong>.</p>
+<ul>
+  <li>You can delete single entries at any time.</li>
+  <li><strong>Settings → Delete data → Delete all data</strong> removes everything: your health and fitness data, watch data, profile, settings, reminders and the encryption key. This cannot be undone.</li>
+  <li><strong>Uninstalling the app</strong> also deletes everything held by the app.</li>
+  <li>Backup files you saved are not deleted by the app. Delete them yourself if you no longer want them.</li>
+</ul>
+<p>If you email us, we keep your emails for up to 2 years after we last hear from you, then delete them.</p>
+
+<h2 id="rights">11. Your rights</h2>
+<p>Under UK law you have the right to:</p>
+<ul>
+  <li>be told how your information is used (this policy)</li>
+  <li>see your information</li>
+  <li>have it corrected</li>
+  <li>have it deleted</li>
+  <li>limit how it is used</li>
+  <li>object to how it is used</li>
+  <li>get a copy of it to take elsewhere</li>
+  <li>withdraw your consent at any time</li>
+</ul>
+<p>Because your information is on your phone and not with us, you can do all of these yourself in the app: view and edit any entry, make a backup or PDF, disconnect Health Connect, or delete your data.</p>
+<p>For information we do hold (such as your emails to us), contact <a href="mailto:privacy@keplerhealth.app"><strong>privacy@keplerhealth.app</strong></a>. We will reply within one month.</p>
+
+<h2 id="estimates">12. Estimates and automated decisions</h2>
+<p>The app works out some numbers on your phone, such as BMI, body fat estimates, energy use and active minutes. These are <strong>estimates for your information only</strong>. They are not a diagnosis, and the app does not make any decision about you that has a legal or similarly significant effect.</p>
+<p>The app is a wellness and record-keeping tool. It is <strong>not a medical device</strong> and does not diagnose, treat, cure or prevent any medical condition. It does not replace advice from your doctor or other healthcare professional. Always talk to a healthcare professional about your health.</p>
+
+<h2 id="transfers">13. Transfers outside the UK</h2>
+<p>We do not transfer your health information outside the UK, because we do not receive it.</p>
+<p>The anonymous ML Kit technical information (section 5) may be processed by Google in other countries under Google's own safeguards.</p>
+
+<h2 id="age">14. Age</h2>
+<p>The app is for adults aged <strong>18 and over</strong>. It is not designed for children, and we do not knowingly allow children to use it.</p>
+
+<h2 id="website">15. This website</h2>
+<p>This website does not use cookies, analytics or tracking. If you email us, we use your email only to reply to you, and we delete it when it is no longer needed (see section 10).</p>
+
+<h2 id="future">16. Future features</h2>
+<p>We may add optional features later, such as AI analysis of your health summary or online backup. <strong>If a feature would send any of your information off your phone, we will:</strong></p>
+<ul>
+  <li>explain clearly what is sent, why, and to whom</li>
+  <li>ask for your permission first, inside the app</li>
+  <li>update this policy before the feature is released</li>
+</ul>
+<p>The app will keep working without these features if you say no.</p>
+
+<h2 id="complaints">17. Complaints</h2>
+<p>If you are unhappy with how we handle your information, please contact us first at <a href="mailto:privacy@keplerhealth.app"><strong>privacy@keplerhealth.app</strong></a>. We will acknowledge your complaint within 30 days, look into it, keep you updated and tell you the outcome.</p>
+<p>If you are not satisfied, you can complain to the <strong>Information Commissioner's Office (ICO)</strong>:</p>
+<ul>
+  <li>website: <a href="https://ico.org.uk/make-a-complaint/">ico.org.uk/make-a-complaint</a></li>
+  <li>phone: 0303 123 1113</li>
+</ul>
+
+<h2 id="changes">18. Changes to this policy</h2>
+<p>We will update this policy when the app or the law changes. The date at the top shows the latest version. If a change is important, we will tell you in the app before it takes effect.</p>
+
+<h2 id="contact">19. Contact us</h2>
+<p>Kepler Health Ltd<br>
+82A James Carter Road, Mildenhall, Suffolk, IP28 7DE, United Kingdom<br>
+Email: <a href="mailto:privacy@keplerhealth.app"><strong>privacy@keplerhealth.app</strong></a></p>
+</main>
+
+<footer>
+  <div class="bar">
+    <nav aria-label="Footer">
+      <a href="about.html">About us</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <p>Kepler Health Ltd · Registered in England and Wales, company number 17609433 · ICO registration ZC328525</p>
+    <p>Registered office: 82A James Carter Road, Mildenhall, Suffolk, IP28 7DE, United Kingdom</p>
+    <p>© 2026 Kepler Health Ltd</p>
+  </div>
+</footer>
+
 </body>
 </html>
