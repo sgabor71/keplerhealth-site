@@ -42,7 +42,7 @@
         <div class="get" id="get" role="region" aria-live="polite">
           <button type="button" id="none">I don't have the app</button>
           <div id="ask" hidden>
-            <h2>You don't have Kepler Health yet. Would you like to download it?</h2>
+            <h2>Don't have Kepler Health yet? Would you like to download it?</h2>
             <p id="soon" hidden>It is not in the app stores yet. Android comes first, early in 2027, then iPhone. You can still read everything above.</p>
             <div id="stores" hidden>
               <a class="store" id="android" rel="noreferrer" hidden>Yes, get it for Android</a>
@@ -55,7 +55,6 @@
       </div>
       <p id="problem" hidden>This link is not complete. Please ask for it again, and copy the whole link.</p>
       <noscript><p>Please turn on JavaScript to see what was shared. The words in the message you received say the same.</p></noscript>
-      <p class="small"><strong>Private:</strong> these details are inside the link itself. Your browser reads them on your phone and does not send them to us.</p>
     </div>
   </main>
 
@@ -95,10 +94,10 @@
     function medLines(f) {
       var out = [], p = f.p;
       function dose(v) { return p.u === 'mg' ? v + ' mg' : v + (v === 1 ? ' tablet' : ' tablets'); }
+      out.push((f.s === 1 ? 'Supplement' : 'Medicine') + ', ' + (f.iv || f.t ? 'with' : 'no') + ' reminders');
       if (f.d) out.push(str(f.d));
       if (f.iv) out.push(every(f.iv, str(f.iu)) + (f.st ? ', from ' + f.st : ''));
       else if (f.t) out.push((f.w ? 'Every ' + and(str(f.w).split(',').map(function (x) { return DAYS[x - 1]; })) : 'Every day') + ' at ' + and(str(f.t).split(',')));
-      else out.push('No reminder set');
       if (f.qs) out.push('Only between ' + f.qs + ' and ' + f.qe);
       if (p) {
         out.push('The dose changes, from ' + day(p.sd) + ':');
@@ -123,22 +122,22 @@
       var f = j.f, title = str(f.n), lines;
       if (j.k === 'med') lines = medLines(f);
       else if (j.k === 'appt') {
-        lines = [day(f.da) + (f.ti ? ' at ' + f.ti : '')];
+        lines = ['Appointment', day(f.da) + (f.ti ? ' at ' + f.ti : '')];
         if (f.tn) lines.push(str(f.tn));
         if (f.wn) lines.push('With: ' + f.wn);
         if (f.wa) lines.push(str(f.wa));
         if (f.wp) lines.push('Phone: ' + f.wp);
       } else if (j.k === 'own') lines = [planText(f.pl)];
       else if (j.k === 'book') {
-        title = f.bk === 'chase' ? (title ? 'Chase a referral: ' + title : 'Chase a referral') : (title ? 'Book an appointment for: ' + title : 'Book an appointment');
+        title = (f.bk === 'chase' ? 'Chase a referral' : 'Book an appointment') + (title ? ': ' + title : '');
         lines = ['Reminder: ' + day(f.da) + ' at ' + f.da.slice(11, 16)];
         if (f.rn) lines.push('Then ' + every(f.rn, str(f.ru)).toLowerCase());
       } else throw new Error('kind');
-      var at = new Date(j.at * 1000);
+      var at = new Date(j.at * 1000), whose = j.n ? ' for ' + j.n : '';
       return {
-        heading: j.n ? j.n + ': ' + title : title,
+        heading: j.k === 'med' || j.k === 'appt' ? 'Add ' + title + whose : 'Add a reminder' + whose + ': ' + title.charAt(0).toUpperCase() + title.slice(1),
         lines: lines,
-        from: (j.by ? 'Shared by ' + j.by : 'Shared') + ', ' + at.getDate() + ' ' + MONTHS[at.getMonth()] + '.' + (j.k === 'med' ? ' Check it against the label.' : '')
+        from: (j.by ? 'Shared by ' + j.by : 'Shared') + ', ' + at.getDate() + ' ' + MONTHS[at.getMonth()] + '.'
       };
     }
 
@@ -192,7 +191,7 @@
     // Still looking at this page after the tap: the app did not open.
     document.getElementById('open').addEventListener('click', function () {
       var left = false;
-      function gone() { left = true; }
+      function gone() { left = true; ask(false); }
       document.addEventListener('visibilitychange', gone, { once: true });
       window.addEventListener('blur', gone, { once: true });
       setTimeout(function () { if (!left && !document.hidden) ask(true); }, 2500);
